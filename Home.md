@@ -25,7 +25,7 @@ The PolarViz consists of three parts: data table, radviz, and histogram as illus
 
 
 # PolarViz
-The PolarViz operation is achieved based on the brush in the histogram. There are severn operations and all of them are controlled by keyboard. When the user generates a brush in the histogram, then he/she can use the keyboard to distort the RadViz plot.
+The PolarViz operation is achieved based on the brush in the histogram. There are severn operations and all of them are controlled by keyboard. When the user generates a brush in the histogram, then he/she can use the keyboard to distort the RadViz plot. ![PolarViz Operations](https://github.com/WYanChao/PolarViz/blob/master/example/PolarVizOperation.png)
 ### Radial Equalization and Radial Local Equalization
 * When pressing 'e' or 'E', the bars in the brush region will be equalized. If the brush covers the whole histogram, then it is radial equalization. Otherwise, it is a radial local equalization.
 ### Radial Movement
@@ -37,6 +37,6 @@ The PolarViz operation is achieved based on the brush in the histogram. There ar
 * When pressing 'z' or 'Z', the bars in the left side of the brush region will not be changed, the bars in the brush region will be compressed, and the bars in the right side of the brush region will be stretched.
 * When pressing 's' or 'S', the bars in the left side of the brush region will not be changed, the bars in the brush region will be stretched, and the bars in the right side of the brush region will compressed.
 
-
+# 
 
 
